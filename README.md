@@ -1,2 +1,2 @@
 # counter-strike-3
-what the fuck did I made lil
+idk why i made ts but it looks cool bruh
